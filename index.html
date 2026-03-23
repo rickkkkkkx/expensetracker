@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="exp.jpg">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Expense Tracker</h1>
+            <div id="user-info" class="user-info" style="display: none;">
+                <span id="user-name">Loading...</span>
+                <button id="logout-btn" class="btn-logout">Logout</button>
+            </div>
+        </header>
+ 
+        <main>
+            <section class="income-section">
+                <h2>Total Income</h2>
+                <div class="input-group">
+                    <label for="total-income">Monthly Income:</label>
+                    <input type="number" id="total-income" placeholder="Enter your total income" step="0.01">
+                </div>
+            </section>
+ 
+            <section class="expenses-section">
+                <h2>Expenses</h2>
+                <div class="expense-form">
+                    <div class="expense-inputs">
+                        <div class="input-group">
+                            <label for="rent-amount">Rent:</label>
+                            <input type="number" id="rent-amount" placeholder="Enter rent amount" step="0.01">
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="food-amount">Food:</label>
+                            <input type="number" id="food-amount" placeholder="Enter food amount" step="0.01">
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="travel-amount">Travel:</label>
+                            <input type="number" id="travel-amount" placeholder="Enter travel amount" step="0.01">
+                        </div>
+
+                        <div class="input-group">
+    <label for="gym-amount">Gym:</label>
+    <input type="number" id="gym-amount" placeholder="Enter gym cost" step="0.01">
+</div>
+
+<div class="input-group">
+    <label for="snacks-amount">Snacks:</label>
+    <input type="number" id="snacks-amount" placeholder="Enter snacks cost" step="0.01">
+</div>
+
+<div class="input-group">
+    <label for="petrol-amount">Petrol:</label>
+    <input type="number" id="petrol-amount" placeholder="Enter petrol cost" step="0.01">
+</div>
+
+<div class="input-group">
+    <label for="room-maintenance-amount">Room Maintenance:</label>
+    <input type="number" id="room-maintenance-amount" placeholder="Enter maintenance cost" step="0.01">
+</div>
+
+<div class="input-group">
+    <label for="maid-cost-amount">Maid Cost:</label>
+    <input type="number" id="maid-cost-amount" placeholder="Enter maid cost" step="0.01">
+</div>
+
+<div class="input-group">
+    <label for="electric-cost-amount">Electric Cost:</label>
+    <input type="number" id="electric-cost-amount" placeholder="Enter electric bill" step="0.01">
+</div>
+
+<div class="input-group">
+    <label for="health-cost-amount">Health Cost:</label>
+    <input type="number" id="health-cost-amount" placeholder="Enter health expenses" step="0.01">
+</div>
+                        
+                        <div class="input-group">
+                            <label for="entertainment-amount">Entertainment:</label>
+                            <input type="number" id="entertainment-amount" placeholder="Enter entertainment amount" step="0.01">
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button id="calculate-btn" class="btn-secondary">Calculate</button>
+                    </div>
+                    <div class="results">
+                        <p>Total Expenses: <span id="total-expenses-result">0</span></p>
+                        <p>Remaining Money: <span id="remaining-result">0</span></p>
+                    </div>
+                </div>
+            </section>
+ 
+        </main>
+    </div>
+ <script type="module" src="script.js"></script>
+ <footer class="footer">
+    <p>© 2026 Expense Tracker | By Ritam </p>
+</footer>
+    </body>
+</html>

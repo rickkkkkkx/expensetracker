@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication - Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="exp.jpg">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <!-- Sign Up Form -->
+        <div id="signup-form" class="auth-form active">
+            <h2>Create Account</h2>
+            <div class="input-group">
+                <label for="signup-name">Full Name</label>
+                <input type="text" id="signup-name" placeholder="Enter your full name">
+            </div>
+            <div class="input-group">
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" placeholder="Enter your email">
+            </div>
+            <div class="input-group">
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" placeholder="Create a password">
+            </div>
+            <button id="signup-btn" class="btn-primary">Sign Up</button>
+            <p class="error-msg" id="signup-error"></p>
+            
+            <div class="divider"><span>OR</span></div>
+            
+            <button id="google-signup-btn" class="btn-google">
+                <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google"> Continue with Google
+            </button>
+            
+            <p class="toggle-text">Already have an account? <span id="show-login">Log In</span></p>
+        </div>
+
+        <!-- Log In Form -->
+        <div id="login-form" class="auth-form hidden">
+            <h2>Welcome Back</h2>
+            <div class="input-group">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" placeholder="Enter your email">
+            </div>
+            <div class="input-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" placeholder="Enter your password">
+            </div>
+            <button id="login-btn" class="btn-primary">Log In</button>
+            <p class="error-msg" id="login-error"></p>
+            
+            <div class="divider"><span>OR</span></div>
+            
+            <button id="google-login-btn" class="btn-google">
+                <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google"> Continue with Google
+            </button>
+            
+            <p class="toggle-text">Don't have an account? <span id="show-signup">Sign Up</span></p>
+        </div>
+    </div>
+    
+    <script type="module" src="auth.js"></script>
+</body>
+</html>
